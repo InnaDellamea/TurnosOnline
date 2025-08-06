@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Turnos Médicos</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>🏥 Sistema de Turnos Médicos</h1>
+
+      <div class="main-grid">
+        <!-- Formulario -->
+        <div class="formulario">
+          <h2>📅 Reservar Turno</h2>
+
+          <label for="nombre">👤 Nombre:</label>
+          <input type="text" id="nombre" placeholder="Tu nombre completo" />
+
+          <label for="especialidad">🏥 Especialidad:</label>
+          <select id="especialidad">
+            <option value="">Seleccionar especialidad</option>
+          </select>
+
+          <label for="horario">⏰ Horario:</label>
+          <select id="horario" disabled>
+            <option value="">Seleccionar horario</option>
+          </select>
+
+          <button class="btn-confirmar" onclick="reservarTurno()">
+            ✅ Confirmar Turno
+          </button>
+
+          <div id="mensaje"></div>
+        </div>
+
+        <!-- Turnos Agendados -->
+        <div class="turnos-section">
+          <div class="turnos-header">
+            <h3>📋 Turnos Agendados</h3>
+          </div>
+
+          <div class="turnos-contador">
+            <div class="contador" id="contador">0</div>
+            <div>turnos reservados</div>
+          </div>
+
+          <div class="turnos-lista" id="listaTurnos">
+            <div class="turno-vacio">
+              <div class="icon">📋</div>
+              <p>No hay turnos agendados</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="js/turnos.js"></script>
+  </body>
+</html>
